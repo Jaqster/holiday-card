@@ -1,7 +1,9 @@
-# 🎁 Lesson: Build and Ship a Holiday Card with HTML, CSS, JavaScript, and GitHub Pages
+# 🎁 Lesson: Create a Holiday Card with HTML, CSS, JavaScript, and GitHub Pages
 
 **Level:** Beginner (no prior web development experience needed)
+
 **Time:** 45–60 minutes
+
 **Materials:** A computer with a web browser and a free [GitHub account](https://github.com/signup) for each student. Students can use [github.dev](https://github.dev) (press `.` on any repository), Codespaces, or any text editor.
 
 ---
@@ -21,8 +23,7 @@ By the end of this lesson, students will be able to:
 
 1. Fork this repository and turn on GitHub Pages. Follow the steps in the [README](README.md#-publish-your-own-copy-on-github-pages).
 2. Optional: In the repository's **Settings**, select **Template repository**. Students can then click **Use this template**.
-3. Optional: Create a [GitHub Classroom](https://classroom.github.com/) assignment that uses this repository as the starter code.
-4. Open your published card so you can project it at the start of class.
+3. Open your published card so you can project it at the start of class.
 
 ---
 
@@ -113,7 +114,7 @@ Ask students: *"Who might struggle with our card, and how could we help them?"*
 - **Younger or newer students:** Have them complete only Challenges 1 and 2 in pairs.
 - **Advanced students:** Add a sound toggle, make the colors change with the time of day, or build a different seasonal theme (new year, winter, or a cultural celebration of their choice).
 - **Collaboration:** Have students open a **pull request** to a classmate's card that adds a kind note to their `stats` list.
-- **Keep learning:** Try [GitHub Skills](https://skills.github.com/) courses such as *Introduction to GitHub* and *GitHub Pages*.
+- **Keep learning:** Try [GitHub Learn](https://learn.github.com/skills) courses such as *Introduction to GitHub* and *GitHub Pages*.
 
 ## ✅ Troubleshooting
 | Problem | Fix |
