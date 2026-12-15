@@ -1,5 +1,7 @@
 # 🎄 Holiday Card from GitHub Education
 
+[Happy Holidays from the GitHub Education Team!](https://jaqster.github.io/holiday-card)
+
 An animated holiday card from the **GitHub Education** team to educators everywhere. It's built with plain HTML, CSS, and JavaScript. It has no frameworks or build tools, and you can host it free on **GitHub Pages**.
 
 **Features**
@@ -54,11 +56,6 @@ Open `styles.css` and edit the variables in the `:root` block. For example, set 
 - **Twinkle speed:** in `styles.css`, change `1.8s` in `.lights li { animation: twinkle … }`.
 - **Gift wiggle:** edit `@keyframes wiggle`.
 - **Light colors:** edit `lightColors` in the `CARD` object.
-
-### 4. Preview locally
-Open `index.html` in a browser by double-clicking it. You can also run `python -m http.server` in the folder and visit `http://localhost:8000`.
-
-> The **Teach with this card** link points to `Lesson.html`, which GitHub Pages generates from `Lesson.md`. That link only works after you publish to Pages.
 
 ## 🍎 Teach with it
 See **[Lesson.md](Lesson.md)** for a 45–60 minute beginner lesson. Students fork the card, customize it, and publish it with GitHub Pages.
