@@ -21,7 +21,7 @@ By the end of this lesson, students will be able to:
 
 ## 🧑‍🏫 Before class (teacher prep, about 10 minutes)
 
-1. Fork this repository and turn on GitHub Pages. Follow the steps in the [README](README.md#-publish-your-own-copy-on-github-pages).
+1. Fork [this repository](https://github.com/Jaqster/holiday-card) and turn on GitHub Pages. Follow the steps in the [README](README.md#-publish-your-own-copy-on-github-pages).
 2. Optional: In the repository's **Settings**, select **Template repository**. Students can then click **Use this template**.
 3. Open your published card so you can project it at the start of class.
 
